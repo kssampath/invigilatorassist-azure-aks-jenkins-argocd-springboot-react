@@ -26,7 +26,7 @@ RUN --mount=type=cache,target=/root/.m2 mvn -B -q -ntp package -DskipTests \
 FROM eclipse-temurin:21-jre-alpine
 ARG APP_VERSION=local
 LABEL org.opencontainers.image.title="invigilator-api" \
-      org.opencontainers.image.source="https://github.com/kssampath/InvigilatorAssist" \
+      org.opencontainers.image.source="https://github.com/kssampath/invigilatorassist-azure-aks-jenkins-argocd-springboot-react" \
       org.opencontainers.image.version="${APP_VERSION}"
 RUN addgroup -S -g 10001 app && adduser -S -u 10001 -G app app
 WORKDIR /app

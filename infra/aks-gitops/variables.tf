@@ -70,7 +70,7 @@ variable "ssh_allowed_cidr" {
 variable "repo_url" {
   description = "Git repository the Jenkins VM clones to get its configuration."
   type        = string
-  default     = "https://github.com/kssampath/InvigilatorAssist.git"
+  default     = "https://github.com/kssampath/invigilatorassist-azure-aks-jenkins-argocd-springboot-react.git"
 }
 
 variable "repo_branch" {

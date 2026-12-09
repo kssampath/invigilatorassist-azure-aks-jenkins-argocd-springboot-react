@@ -37,7 +37,7 @@ ACR_USERNAME=$ACR_USERNAME
 ACR_PASSWORD=$ACR_PASSWORD
 GITHUB_USER=$GITHUB_PUSH_USER
 GITHUB_TOKEN=$GITHUB_PUSH_TOKEN
-GIT_REPO_URL=https://github.com/kssampath/InvigilatorAssist.git
+GIT_REPO_URL=https://github.com/kssampath/invigilatorassist-azure-aks-jenkins-argocd-springboot-react.git
 GIT_BRANCH=master
 APP_URL=${APP_IP:+http://$APP_IP}
 ENV

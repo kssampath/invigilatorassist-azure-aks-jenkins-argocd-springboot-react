@@ -17,7 +17,7 @@ RUN npm run build
 FROM nginxinc/nginx-unprivileged:1.27-alpine
 ARG APP_VERSION=local
 LABEL org.opencontainers.image.title="invigilator-web" \
-      org.opencontainers.image.source="https://github.com/kssampath/InvigilatorAssist" \
+      org.opencontainers.image.source="https://github.com/kssampath/invigilatorassist-azure-aks-jenkins-argocd-springboot-react" \
       org.opencontainers.image.version="${APP_VERSION}"
 ENV API_UPSTREAM=invigilator-api:8080 \
     APP_VERSION=${APP_VERSION}

@@ -32,7 +32,7 @@ VM_NAME=${VM_NAME:-vm-jenkins}
 VM_SIZES=${VM_SIZE:-"Standard_D2s_v3 Standard_B2s"}
 ALLOW_FROM=${ALLOW_FROM:-Internet}
 GIT_BRANCH=${GIT_BRANCH:-master}
-REPO_URL=${GIT_REPO_URL:-https://github.com/kssampath/InvigilatorAssist.git}
+REPO_URL=${GIT_REPO_URL:-https://github.com/kssampath/invigilatorassist-azure-aks-jenkins-argocd-springboot-react.git}
 ADMIN_USER=azureuser
 REMOTE_DIR=/opt/invigilatorassist
 
