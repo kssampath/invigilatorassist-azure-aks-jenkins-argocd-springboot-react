@@ -59,7 +59,7 @@ jobs:
             scm {
               git {
                 remote {
-                  url('${GIT_REPO_URL:-https://github.com/kssampath/InvigilatorAssist.git}')
+                  url('${GIT_REPO_URL:-https://github.com/kssampath/invigilatorassist-azure-aks-jenkins-argocd-springboot-react.git}')
                   credentials('github-credentials')
                 }
                 branch('*/${GIT_BRANCH:-master}')

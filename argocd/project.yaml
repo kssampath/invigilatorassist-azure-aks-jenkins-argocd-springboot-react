@@ -7,7 +7,7 @@ metadata:
 spec:
   description: InvigilatorAssist exam operations platform
   sourceRepos:
-    - https://github.com/kssampath/InvigilatorAssist.git
+    - https://github.com/kssampath/invigilatorassist-azure-aks-jenkins-argocd-springboot-react.git
   destinations:
     - server: https://kubernetes.default.svc
       namespace: invigilator

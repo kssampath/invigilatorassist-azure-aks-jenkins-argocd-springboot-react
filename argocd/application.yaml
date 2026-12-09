@@ -14,7 +14,7 @@ metadata:
 spec:
   project: invigilator
   source:
-    repoURL: https://github.com/kssampath/InvigilatorAssist.git
+    repoURL: https://github.com/kssampath/invigilatorassist-azure-aks-jenkins-argocd-springboot-react.git
     targetRevision: master
     path: k8s
   destination:
